@@ -1,0 +1,4 @@
+lasio
+matplotlib>=3.8
+numpy
+scikit-learn==1.6.1
