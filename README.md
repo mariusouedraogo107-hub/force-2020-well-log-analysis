@@ -10,7 +10,7 @@ Ce projet combine l’analyse pétrophysique et la classification lithologique s
 - Sur 15/9-13, six intervalles gréseux candidats totalisent **47,42 m le long du puits**. Le plus épais s’étend de **2 406,16 à 2 433,82 m**.
 - Dans cet intervalle, la saturation en eau médiane selon Archie vaut **47,1 %** pour `Rw = 0,10 Ω·m`, `a = 1` et `m = n = 2`. Cette estimation dépend des hypothèses, et la résistivité de l’eau reste à calibrer.
 
-[Rapport technique](Rapport_FORCE_2020_OUEDRAOGO.docx) · [Résultats du modèle](resultats_lithologie.json) · [Intervalles candidats](intervalles_15_9-13.csv)
+[Rapport technique (PDF)](Rapport_FORCE_2020_OUEDRAOGO.pdf) · [Résultats du modèle](resultats_lithologie.json) · [Intervalles candidats](intervalles_15_9-13.csv)
 
 ![Lithologies et intervalles candidats du puits 15/9-13](intervalles_15_9-13.png)
 
